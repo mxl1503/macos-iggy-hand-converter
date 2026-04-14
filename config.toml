@@ -1,0 +1,13 @@
+[paths]
+output_dir = "~/poker/hand_histories"
+
+[capture]
+poll_interval_ms = 400
+table_size = "6max"
+
+[player]
+hero_name = "Hero"
+
+[debug]
+save_screenshots = false
+log_level = "INFO"

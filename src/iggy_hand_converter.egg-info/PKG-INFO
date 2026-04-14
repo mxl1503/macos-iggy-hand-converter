@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: iggy-hand-converter
+Version: 0.1.0
+Summary: Real-time Ignition Casino hand history grabber for macOS with PokerTracker 4 HUD support
+Requires-Python: >=3.11
+Requires-Dist: pyobjc-framework-Quartz
+Requires-Dist: pyobjc-framework-Vision
+Requires-Dist: pyobjc-framework-Cocoa
+Requires-Dist: opencv-python-headless
+Requires-Dist: Pillow
+Requires-Dist: numpy

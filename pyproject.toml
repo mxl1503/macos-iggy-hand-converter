@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iggy-hand-converter"
+version = "0.1.0"
+description = "Real-time Ignition Casino hand history grabber for macOS with PokerTracker 4 HUD support"
+requires-python = ">=3.11"
+dependencies = [
+    "pyobjc-framework-Quartz",
+    "pyobjc-framework-Vision",
+    "pyobjc-framework-Cocoa",
+    "opencv-python-headless",
+    "Pillow",
+    "numpy",
+]
+
+[project.scripts]
+iggy = "iggy.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,6 @@
+pyobjc-framework-Quartz
+pyobjc-framework-Vision
+pyobjc-framework-Cocoa
+opencv-python-headless
+Pillow
+numpy
